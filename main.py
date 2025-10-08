@@ -70,3 +70,4 @@ if __name__ == "__main__":
     canvas = kmeans.do_KMeans(max_iters=20)
     kmeans.show_result()
     cv2.imwrite("Quantized_with_palette.png", canvas)
+
